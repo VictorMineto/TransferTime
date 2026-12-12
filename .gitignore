@@ -1,0 +1,10 @@
+data/raw/
+runs/weights/
+profiles/
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+*.tmp*
+results/predictions.npz
