@@ -1,0 +1,21 @@
+{
+  "profile": "smoke",
+  "domains": "ET",
+  "seeds": [
+    17
+  ],
+  "nets": [
+    "TCN",
+    "NBEATS",
+    "LSTM"
+  ],
+  "budgets": [
+    10,
+    100
+  ],
+  "pre": 3,
+  "steps": 2,
+  "long": 4,
+  "batch": 16,
+  "subsets": false
+}

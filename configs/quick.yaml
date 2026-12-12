@@ -1,0 +1,19 @@
+{
+  "profile": "quick",
+  "domains": "ET",
+  "seeds": [
+    17
+  ],
+  "nets": [
+    "TCN"
+  ],
+  "budgets": [
+    10,
+    100
+  ],
+  "pre": 1000,
+  "steps": 150,
+  "long": 1500,
+  "batch": 16,
+  "subsets": false
+}

@@ -1,0 +1,27 @@
+{
+  "profile": "full",
+  "domains": "ETWX",
+  "seeds": [
+    17,
+    42,
+    93
+  ],
+  "nets": [
+    "TCN",
+    "NBEATS",
+    "LSTM"
+  ],
+  "budgets": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    100
+  ],
+  "pre": 1000,
+  "steps": 150,
+  "long": 1500,
+  "batch": 16,
+  "subsets": true
+}
