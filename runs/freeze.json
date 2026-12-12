@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-12 19:10:07.428337+00:00",
+  "digest": "07eba420d527d07d43882b8ac58082c4e49b06859740e0c7b3606418dee10063",
+  "config": {
+    "profile": "full",
+    "domains": "ETWX",
+    "seeds": [
+      17,
+      42,
+      93
+    ],
+    "nets": [
+      "TCN",
+      "NBEATS",
+      "LSTM"
+    ],
+    "budgets": [
+      1,
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "pre": 1000,
+    "steps": 150,
+    "long": 1500,
+    "batch": 16,
+    "subsets": true
+  },
+  "load_seconds": 2.5766659820001223,
+  "protocol": "02d6aa51f4d6c50df5e1bb5130b3cdbb194f69680bcc0f96639011c45a6902a5"
+}

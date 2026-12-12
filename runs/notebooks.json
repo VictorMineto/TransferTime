@@ -1,0 +1,9 @@
+{
+  "01_data_and_signal_analysis": "clean kernel, executed",
+  "02_models_and_transfer": "clean kernel, executed",
+  "03_data_efficiency": "clean kernel, executed",
+  "04_transfer_matrix": "clean kernel, executed",
+  "05_source_selection": "clean kernel, executed",
+  "06_conclusions": "clean kernel, executed",
+  "run_full_colab": "clean kernel, dry run"
+}

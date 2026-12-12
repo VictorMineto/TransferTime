@@ -1,0 +1,1465 @@
+net,method,source,target,channel,hit
+LSTM,fine,E,E,135,1.0
+LSTM,fine,E,E,158,not reached
+LSTM,fine,E,E,162,1.0
+LSTM,fine,E,E,171,1.0
+LSTM,fine,E,E,177,1.0
+LSTM,fine,E,E,191,1.0
+LSTM,fine,E,E,245,1.0
+LSTM,fine,E,E,307,not reached
+LSTM,fine,E,T,160,1.0
+LSTM,fine,E,T,390,1.0
+LSTM,fine,E,T,452,1.0
+LSTM,fine,E,T,595,1.0
+LSTM,fine,E,T,706,1.0
+LSTM,fine,E,T,795,1.0
+LSTM,fine,E,T,801,1.0
+LSTM,fine,E,T,857,1.0
+LSTM,fine,E,W,SWDR (W/m�),10.0
+LSTM,fine,E,W,Tdew (degC),not reached
+LSTM,fine,E,W,rh (%),10.0
+LSTM,fine,E,W,rho (g/m**3),not reached
+LSTM,fine,E,X,2,not reached
+LSTM,fine,E,X,4,not reached
+LSTM,fine,E,X,5,not reached
+LSTM,fine,E,X,6,not reached
+LSTM,fine,T,E,135,10.0
+LSTM,fine,T,E,158,10.0
+LSTM,fine,T,E,162,10.0
+LSTM,fine,T,E,171,10.0
+LSTM,fine,T,E,177,10.0
+LSTM,fine,T,E,191,10.0
+LSTM,fine,T,E,245,10.0
+LSTM,fine,T,E,307,10.0
+LSTM,fine,T,T,160,1.0
+LSTM,fine,T,T,390,1.0
+LSTM,fine,T,T,452,1.0
+LSTM,fine,T,T,595,1.0
+LSTM,fine,T,T,706,1.0
+LSTM,fine,T,T,795,1.0
+LSTM,fine,T,T,801,1.0
+LSTM,fine,T,T,857,1.0
+LSTM,fine,T,W,SWDR (W/m�),1.0
+LSTM,fine,T,W,Tdew (degC),not reached
+LSTM,fine,T,W,rh (%),1.0
+LSTM,fine,T,W,rho (g/m**3),5.0
+LSTM,fine,T,X,2,not reached
+LSTM,fine,T,X,4,not reached
+LSTM,fine,T,X,5,not reached
+LSTM,fine,T,X,6,not reached
+LSTM,fine,W,E,135,10.0
+LSTM,fine,W,E,158,10.0
+LSTM,fine,W,E,162,not reached
+LSTM,fine,W,E,171,10.0
+LSTM,fine,W,E,177,10.0
+LSTM,fine,W,E,191,100.0
+LSTM,fine,W,E,245,100.0
+LSTM,fine,W,E,307,10.0
+LSTM,fine,W,T,160,10.0
+LSTM,fine,W,T,390,not reached
+LSTM,fine,W,T,452,not reached
+LSTM,fine,W,T,595,10.0
+LSTM,fine,W,T,706,not reached
+LSTM,fine,W,T,795,10.0
+LSTM,fine,W,T,801,not reached
+LSTM,fine,W,T,857,100.0
+LSTM,fine,W,W,SWDR (W/m�),1.0
+LSTM,fine,W,W,Tdew (degC),1.0
+LSTM,fine,W,W,rh (%),1.0
+LSTM,fine,W,W,rho (g/m**3),1.0
+LSTM,fine,W,X,2,1.0
+LSTM,fine,W,X,4,10.0
+LSTM,fine,W,X,5,1.0
+LSTM,fine,W,X,6,1.0
+LSTM,fine,X,E,135,not reached
+LSTM,fine,X,E,158,not reached
+LSTM,fine,X,E,162,not reached
+LSTM,fine,X,E,171,not reached
+LSTM,fine,X,E,177,not reached
+LSTM,fine,X,E,191,not reached
+LSTM,fine,X,E,245,not reached
+LSTM,fine,X,E,307,not reached
+LSTM,fine,X,T,160,not reached
+LSTM,fine,X,T,390,not reached
+LSTM,fine,X,T,452,not reached
+LSTM,fine,X,T,595,not reached
+LSTM,fine,X,T,706,not reached
+LSTM,fine,X,T,795,not reached
+LSTM,fine,X,T,801,not reached
+LSTM,fine,X,T,857,not reached
+LSTM,fine,X,W,SWDR (W/m�),10.0
+LSTM,fine,X,W,Tdew (degC),10.0
+LSTM,fine,X,W,rh (%),10.0
+LSTM,fine,X,W,rho (g/m**3),10.0
+LSTM,fine,X,X,2,1.0
+LSTM,fine,X,X,4,10.0
+LSTM,fine,X,X,5,1.0
+LSTM,fine,X,X,6,1.0
+LSTM,frozen,E,E,135,1.0
+LSTM,frozen,E,E,158,not reached
+LSTM,frozen,E,E,162,1.0
+LSTM,frozen,E,E,171,1.0
+LSTM,frozen,E,E,177,1.0
+LSTM,frozen,E,E,191,1.0
+LSTM,frozen,E,E,245,1.0
+LSTM,frozen,E,E,307,1.0
+LSTM,frozen,E,T,160,1.0
+LSTM,frozen,E,T,390,1.0
+LSTM,frozen,E,T,452,1.0
+LSTM,frozen,E,T,595,1.0
+LSTM,frozen,E,T,706,1.0
+LSTM,frozen,E,T,795,1.0
+LSTM,frozen,E,T,801,5.0
+LSTM,frozen,E,T,857,1.0
+LSTM,frozen,E,W,SWDR (W/m�),10.0
+LSTM,frozen,E,W,Tdew (degC),not reached
+LSTM,frozen,E,W,rh (%),10.0
+LSTM,frozen,E,W,rho (g/m**3),not reached
+LSTM,frozen,E,X,2,not reached
+LSTM,frozen,E,X,4,not reached
+LSTM,frozen,E,X,5,not reached
+LSTM,frozen,E,X,6,not reached
+LSTM,frozen,T,E,135,10.0
+LSTM,frozen,T,E,158,not reached
+LSTM,frozen,T,E,162,not reached
+LSTM,frozen,T,E,171,not reached
+LSTM,frozen,T,E,177,not reached
+LSTM,frozen,T,E,191,not reached
+LSTM,frozen,T,E,245,100.0
+LSTM,frozen,T,E,307,not reached
+LSTM,frozen,T,T,160,1.0
+LSTM,frozen,T,T,390,1.0
+LSTM,frozen,T,T,452,1.0
+LSTM,frozen,T,T,595,1.0
+LSTM,frozen,T,T,706,1.0
+LSTM,frozen,T,T,795,1.0
+LSTM,frozen,T,T,801,1.0
+LSTM,frozen,T,T,857,1.0
+LSTM,frozen,T,W,SWDR (W/m�),5.0
+LSTM,frozen,T,W,Tdew (degC),not reached
+LSTM,frozen,T,W,rh (%),1.0
+LSTM,frozen,T,W,rho (g/m**3),not reached
+LSTM,frozen,T,X,2,not reached
+LSTM,frozen,T,X,4,not reached
+LSTM,frozen,T,X,5,not reached
+LSTM,frozen,T,X,6,not reached
+LSTM,frozen,W,E,135,not reached
+LSTM,frozen,W,E,158,not reached
+LSTM,frozen,W,E,162,not reached
+LSTM,frozen,W,E,171,not reached
+LSTM,frozen,W,E,177,not reached
+LSTM,frozen,W,E,191,not reached
+LSTM,frozen,W,E,245,not reached
+LSTM,frozen,W,E,307,100.0
+LSTM,frozen,W,T,160,not reached
+LSTM,frozen,W,T,390,not reached
+LSTM,frozen,W,T,452,not reached
+LSTM,frozen,W,T,595,not reached
+LSTM,frozen,W,T,706,not reached
+LSTM,frozen,W,T,795,not reached
+LSTM,frozen,W,T,801,not reached
+LSTM,frozen,W,T,857,not reached
+LSTM,frozen,W,W,SWDR (W/m�),1.0
+LSTM,frozen,W,W,Tdew (degC),not reached
+LSTM,frozen,W,W,rh (%),1.0
+LSTM,frozen,W,W,rho (g/m**3),5.0
+LSTM,frozen,W,X,2,not reached
+LSTM,frozen,W,X,4,not reached
+LSTM,frozen,W,X,5,not reached
+LSTM,frozen,W,X,6,not reached
+LSTM,frozen,X,E,135,not reached
+LSTM,frozen,X,E,158,not reached
+LSTM,frozen,X,E,162,not reached
+LSTM,frozen,X,E,171,not reached
+LSTM,frozen,X,E,177,not reached
+LSTM,frozen,X,E,191,not reached
+LSTM,frozen,X,E,245,not reached
+LSTM,frozen,X,E,307,not reached
+LSTM,frozen,X,T,160,not reached
+LSTM,frozen,X,T,390,not reached
+LSTM,frozen,X,T,452,not reached
+LSTM,frozen,X,T,595,not reached
+LSTM,frozen,X,T,706,not reached
+LSTM,frozen,X,T,795,not reached
+LSTM,frozen,X,T,801,not reached
+LSTM,frozen,X,T,857,not reached
+LSTM,frozen,X,W,SWDR (W/m�),10.0
+LSTM,frozen,X,W,Tdew (degC),not reached
+LSTM,frozen,X,W,rh (%),10.0
+LSTM,frozen,X,W,rho (g/m**3),100.0
+LSTM,frozen,X,X,2,not reached
+LSTM,frozen,X,X,4,not reached
+LSTM,frozen,X,X,5,not reached
+LSTM,frozen,X,X,6,not reached
+LSTM,mmd,E,E,135,1.0
+LSTM,mmd,E,E,158,not reached
+LSTM,mmd,E,E,162,1.0
+LSTM,mmd,E,E,171,1.0
+LSTM,mmd,E,E,177,1.0
+LSTM,mmd,E,E,191,1.0
+LSTM,mmd,E,E,245,1.0
+LSTM,mmd,E,E,307,not reached
+LSTM,mmd,E,T,160,1.0
+LSTM,mmd,E,T,390,1.0
+LSTM,mmd,E,T,452,1.0
+LSTM,mmd,E,T,595,1.0
+LSTM,mmd,E,T,706,1.0
+LSTM,mmd,E,T,795,1.0
+LSTM,mmd,E,T,801,1.0
+LSTM,mmd,E,T,857,1.0
+LSTM,mmd,E,W,SWDR (W/m�),10.0
+LSTM,mmd,E,W,Tdew (degC),not reached
+LSTM,mmd,E,W,rh (%),10.0
+LSTM,mmd,E,W,rho (g/m**3),not reached
+LSTM,mmd,E,X,2,not reached
+LSTM,mmd,E,X,4,not reached
+LSTM,mmd,E,X,5,not reached
+LSTM,mmd,E,X,6,not reached
+LSTM,mmd,T,E,135,10.0
+LSTM,mmd,T,E,158,10.0
+LSTM,mmd,T,E,162,10.0
+LSTM,mmd,T,E,171,10.0
+LSTM,mmd,T,E,177,10.0
+LSTM,mmd,T,E,191,10.0
+LSTM,mmd,T,E,245,10.0
+LSTM,mmd,T,E,307,10.0
+LSTM,mmd,T,T,160,1.0
+LSTM,mmd,T,T,390,1.0
+LSTM,mmd,T,T,452,1.0
+LSTM,mmd,T,T,595,1.0
+LSTM,mmd,T,T,706,1.0
+LSTM,mmd,T,T,795,1.0
+LSTM,mmd,T,T,801,1.0
+LSTM,mmd,T,T,857,1.0
+LSTM,mmd,T,W,SWDR (W/m�),1.0
+LSTM,mmd,T,W,Tdew (degC),not reached
+LSTM,mmd,T,W,rh (%),1.0
+LSTM,mmd,T,W,rho (g/m**3),5.0
+LSTM,mmd,T,X,2,not reached
+LSTM,mmd,T,X,4,not reached
+LSTM,mmd,T,X,5,not reached
+LSTM,mmd,T,X,6,not reached
+LSTM,mmd,W,E,135,10.0
+LSTM,mmd,W,E,158,10.0
+LSTM,mmd,W,E,162,100.0
+LSTM,mmd,W,E,171,10.0
+LSTM,mmd,W,E,177,10.0
+LSTM,mmd,W,E,191,100.0
+LSTM,mmd,W,E,245,100.0
+LSTM,mmd,W,E,307,10.0
+LSTM,mmd,W,T,160,10.0
+LSTM,mmd,W,T,390,not reached
+LSTM,mmd,W,T,452,not reached
+LSTM,mmd,W,T,595,10.0
+LSTM,mmd,W,T,706,not reached
+LSTM,mmd,W,T,795,10.0
+LSTM,mmd,W,T,801,not reached
+LSTM,mmd,W,T,857,100.0
+LSTM,mmd,W,W,SWDR (W/m�),1.0
+LSTM,mmd,W,W,Tdew (degC),1.0
+LSTM,mmd,W,W,rh (%),1.0
+LSTM,mmd,W,W,rho (g/m**3),1.0
+LSTM,mmd,W,X,2,1.0
+LSTM,mmd,W,X,4,10.0
+LSTM,mmd,W,X,5,1.0
+LSTM,mmd,W,X,6,1.0
+LSTM,mmd,X,E,135,not reached
+LSTM,mmd,X,E,158,not reached
+LSTM,mmd,X,E,162,not reached
+LSTM,mmd,X,E,171,not reached
+LSTM,mmd,X,E,177,not reached
+LSTM,mmd,X,E,191,not reached
+LSTM,mmd,X,E,245,not reached
+LSTM,mmd,X,E,307,not reached
+LSTM,mmd,X,T,160,not reached
+LSTM,mmd,X,T,390,not reached
+LSTM,mmd,X,T,452,not reached
+LSTM,mmd,X,T,595,not reached
+LSTM,mmd,X,T,706,not reached
+LSTM,mmd,X,T,795,not reached
+LSTM,mmd,X,T,801,not reached
+LSTM,mmd,X,T,857,not reached
+LSTM,mmd,X,W,SWDR (W/m�),10.0
+LSTM,mmd,X,W,Tdew (degC),10.0
+LSTM,mmd,X,W,rh (%),10.0
+LSTM,mmd,X,W,rho (g/m**3),10.0
+LSTM,mmd,X,X,2,1.0
+LSTM,mmd,X,X,4,10.0
+LSTM,mmd,X,X,5,1.0
+LSTM,mmd,X,X,6,1.0
+LSTM,scratch,_,E,135,1.0
+LSTM,scratch,_,E,158,1.0
+LSTM,scratch,_,E,162,1.0
+LSTM,scratch,_,E,171,1.0
+LSTM,scratch,_,E,177,1.0
+LSTM,scratch,_,E,191,1.0
+LSTM,scratch,_,E,245,1.0
+LSTM,scratch,_,E,307,1.0
+LSTM,scratch,_,T,160,1.0
+LSTM,scratch,_,T,390,1.0
+LSTM,scratch,_,T,452,100.0
+LSTM,scratch,_,T,595,1.0
+LSTM,scratch,_,T,706,1.0
+LSTM,scratch,_,T,795,1.0
+LSTM,scratch,_,T,801,5.0
+LSTM,scratch,_,T,857,100.0
+LSTM,scratch,_,W,SWDR (W/m�),1.0
+LSTM,scratch,_,W,Tdew (degC),100.0
+LSTM,scratch,_,W,rh (%),1.0
+LSTM,scratch,_,W,rho (g/m**3),100.0
+LSTM,scratch,_,X,2,100.0
+LSTM,scratch,_,X,4,100.0
+LSTM,scratch,_,X,5,100.0
+LSTM,scratch,_,X,6,100.0
+LSTM,zero,E,E,135,1.0
+LSTM,zero,E,E,158,not reached
+LSTM,zero,E,E,162,1.0
+LSTM,zero,E,E,171,1.0
+LSTM,zero,E,E,177,1.0
+LSTM,zero,E,E,191,1.0
+LSTM,zero,E,E,245,1.0
+LSTM,zero,E,E,307,not reached
+LSTM,zero,E,T,160,not reached
+LSTM,zero,E,T,390,not reached
+LSTM,zero,E,T,452,not reached
+LSTM,zero,E,T,595,not reached
+LSTM,zero,E,T,706,not reached
+LSTM,zero,E,T,795,not reached
+LSTM,zero,E,T,801,not reached
+LSTM,zero,E,T,857,1.0
+LSTM,zero,E,W,SWDR (W/m�),1.0
+LSTM,zero,E,W,Tdew (degC),not reached
+LSTM,zero,E,W,rh (%),1.0
+LSTM,zero,E,W,rho (g/m**3),not reached
+LSTM,zero,E,X,2,not reached
+LSTM,zero,E,X,4,not reached
+LSTM,zero,E,X,5,not reached
+LSTM,zero,E,X,6,not reached
+LSTM,zero,T,E,135,1.0
+LSTM,zero,T,E,158,not reached
+LSTM,zero,T,E,162,1.0
+LSTM,zero,T,E,171,1.0
+LSTM,zero,T,E,177,1.0
+LSTM,zero,T,E,191,1.0
+LSTM,zero,T,E,245,1.0
+LSTM,zero,T,E,307,1.0
+LSTM,zero,T,T,160,1.0
+LSTM,zero,T,T,390,1.0
+LSTM,zero,T,T,452,1.0
+LSTM,zero,T,T,595,1.0
+LSTM,zero,T,T,706,1.0
+LSTM,zero,T,T,795,1.0
+LSTM,zero,T,T,801,1.0
+LSTM,zero,T,T,857,1.0
+LSTM,zero,T,W,SWDR (W/m�),1.0
+LSTM,zero,T,W,Tdew (degC),not reached
+LSTM,zero,T,W,rh (%),1.0
+LSTM,zero,T,W,rho (g/m**3),not reached
+LSTM,zero,T,X,2,not reached
+LSTM,zero,T,X,4,not reached
+LSTM,zero,T,X,5,not reached
+LSTM,zero,T,X,6,not reached
+LSTM,zero,W,E,135,not reached
+LSTM,zero,W,E,158,not reached
+LSTM,zero,W,E,162,not reached
+LSTM,zero,W,E,171,not reached
+LSTM,zero,W,E,177,not reached
+LSTM,zero,W,E,191,not reached
+LSTM,zero,W,E,245,not reached
+LSTM,zero,W,E,307,not reached
+LSTM,zero,W,T,160,not reached
+LSTM,zero,W,T,390,not reached
+LSTM,zero,W,T,452,not reached
+LSTM,zero,W,T,595,not reached
+LSTM,zero,W,T,706,not reached
+LSTM,zero,W,T,795,not reached
+LSTM,zero,W,T,801,not reached
+LSTM,zero,W,T,857,not reached
+LSTM,zero,W,W,SWDR (W/m�),1.0
+LSTM,zero,W,W,Tdew (degC),1.0
+LSTM,zero,W,W,rh (%),1.0
+LSTM,zero,W,W,rho (g/m**3),1.0
+LSTM,zero,W,X,2,1.0
+LSTM,zero,W,X,4,not reached
+LSTM,zero,W,X,5,1.0
+LSTM,zero,W,X,6,1.0
+LSTM,zero,X,E,135,not reached
+LSTM,zero,X,E,158,not reached
+LSTM,zero,X,E,162,not reached
+LSTM,zero,X,E,171,not reached
+LSTM,zero,X,E,177,not reached
+LSTM,zero,X,E,191,not reached
+LSTM,zero,X,E,245,not reached
+LSTM,zero,X,E,307,not reached
+LSTM,zero,X,T,160,not reached
+LSTM,zero,X,T,390,not reached
+LSTM,zero,X,T,452,not reached
+LSTM,zero,X,T,595,not reached
+LSTM,zero,X,T,706,not reached
+LSTM,zero,X,T,795,not reached
+LSTM,zero,X,T,801,not reached
+LSTM,zero,X,T,857,not reached
+LSTM,zero,X,W,SWDR (W/m�),1.0
+LSTM,zero,X,W,Tdew (degC),1.0
+LSTM,zero,X,W,rh (%),not reached
+LSTM,zero,X,W,rho (g/m**3),1.0
+LSTM,zero,X,X,2,1.0
+LSTM,zero,X,X,4,1.0
+LSTM,zero,X,X,5,1.0
+LSTM,zero,X,X,6,1.0
+NBEATS,fine,E,E,135,1.0
+NBEATS,fine,E,E,158,1.0
+NBEATS,fine,E,E,162,1.0
+NBEATS,fine,E,E,171,1.0
+NBEATS,fine,E,E,177,1.0
+NBEATS,fine,E,E,191,1.0
+NBEATS,fine,E,E,245,1.0
+NBEATS,fine,E,E,307,1.0
+NBEATS,fine,E,T,160,1.0
+NBEATS,fine,E,T,390,1.0
+NBEATS,fine,E,T,452,1.0
+NBEATS,fine,E,T,595,1.0
+NBEATS,fine,E,T,706,1.0
+NBEATS,fine,E,T,795,1.0
+NBEATS,fine,E,T,801,1.0
+NBEATS,fine,E,T,857,1.0
+NBEATS,fine,E,W,SWDR (W/m�),10.0
+NBEATS,fine,E,W,Tdew (degC),10.0
+NBEATS,fine,E,W,rh (%),10.0
+NBEATS,fine,E,W,rho (g/m**3),10.0
+NBEATS,fine,E,X,2,10.0
+NBEATS,fine,E,X,4,100.0
+NBEATS,fine,E,X,5,100.0
+NBEATS,fine,E,X,6,10.0
+NBEATS,fine,T,E,135,10.0
+NBEATS,fine,T,E,158,10.0
+NBEATS,fine,T,E,162,10.0
+NBEATS,fine,T,E,171,10.0
+NBEATS,fine,T,E,177,10.0
+NBEATS,fine,T,E,191,10.0
+NBEATS,fine,T,E,245,10.0
+NBEATS,fine,T,E,307,10.0
+NBEATS,fine,T,T,160,1.0
+NBEATS,fine,T,T,390,1.0
+NBEATS,fine,T,T,452,1.0
+NBEATS,fine,T,T,595,1.0
+NBEATS,fine,T,T,706,1.0
+NBEATS,fine,T,T,795,1.0
+NBEATS,fine,T,T,801,1.0
+NBEATS,fine,T,T,857,1.0
+NBEATS,fine,T,W,SWDR (W/m�),1.0
+NBEATS,fine,T,W,Tdew (degC),not reached
+NBEATS,fine,T,W,rh (%),5.0
+NBEATS,fine,T,W,rho (g/m**3),10.0
+NBEATS,fine,T,X,2,100.0
+NBEATS,fine,T,X,4,10.0
+NBEATS,fine,T,X,5,100.0
+NBEATS,fine,T,X,6,10.0
+NBEATS,fine,W,E,135,10.0
+NBEATS,fine,W,E,158,not reached
+NBEATS,fine,W,E,162,not reached
+NBEATS,fine,W,E,171,10.0
+NBEATS,fine,W,E,177,not reached
+NBEATS,fine,W,E,191,10.0
+NBEATS,fine,W,E,245,not reached
+NBEATS,fine,W,E,307,not reached
+NBEATS,fine,W,T,160,not reached
+NBEATS,fine,W,T,390,not reached
+NBEATS,fine,W,T,452,10.0
+NBEATS,fine,W,T,595,not reached
+NBEATS,fine,W,T,706,not reached
+NBEATS,fine,W,T,795,not reached
+NBEATS,fine,W,T,801,10.0
+NBEATS,fine,W,T,857,10.0
+NBEATS,fine,W,W,SWDR (W/m�),1.0
+NBEATS,fine,W,W,Tdew (degC),10.0
+NBEATS,fine,W,W,rh (%),5.0
+NBEATS,fine,W,W,rho (g/m**3),5.0
+NBEATS,fine,W,X,2,10.0
+NBEATS,fine,W,X,4,10.0
+NBEATS,fine,W,X,5,10.0
+NBEATS,fine,W,X,6,10.0
+NBEATS,fine,X,E,135,not reached
+NBEATS,fine,X,E,158,not reached
+NBEATS,fine,X,E,162,not reached
+NBEATS,fine,X,E,171,not reached
+NBEATS,fine,X,E,177,not reached
+NBEATS,fine,X,E,191,5.0
+NBEATS,fine,X,E,245,not reached
+NBEATS,fine,X,E,307,not reached
+NBEATS,fine,X,T,160,not reached
+NBEATS,fine,X,T,390,not reached
+NBEATS,fine,X,T,452,10.0
+NBEATS,fine,X,T,595,not reached
+NBEATS,fine,X,T,706,not reached
+NBEATS,fine,X,T,795,not reached
+NBEATS,fine,X,T,801,not reached
+NBEATS,fine,X,T,857,10.0
+NBEATS,fine,X,W,SWDR (W/m�),not reached
+NBEATS,fine,X,W,Tdew (degC),10.0
+NBEATS,fine,X,W,rh (%),10.0
+NBEATS,fine,X,W,rho (g/m**3),10.0
+NBEATS,fine,X,X,2,10.0
+NBEATS,fine,X,X,4,10.0
+NBEATS,fine,X,X,5,10.0
+NBEATS,fine,X,X,6,10.0
+NBEATS,frozen,E,E,135,1.0
+NBEATS,frozen,E,E,158,10.0
+NBEATS,frozen,E,E,162,25.0
+NBEATS,frozen,E,E,171,10.0
+NBEATS,frozen,E,E,177,not reached
+NBEATS,frozen,E,E,191,5.0
+NBEATS,frozen,E,E,245,5.0
+NBEATS,frozen,E,E,307,not reached
+NBEATS,frozen,E,T,160,not reached
+NBEATS,frozen,E,T,390,not reached
+NBEATS,frozen,E,T,452,1.0
+NBEATS,frozen,E,T,595,not reached
+NBEATS,frozen,E,T,706,not reached
+NBEATS,frozen,E,T,795,not reached
+NBEATS,frozen,E,T,801,1.0
+NBEATS,frozen,E,T,857,1.0
+NBEATS,frozen,E,W,SWDR (W/m�),100.0
+NBEATS,frozen,E,W,Tdew (degC),100.0
+NBEATS,frozen,E,W,rh (%),10.0
+NBEATS,frozen,E,W,rho (g/m**3),not reached
+NBEATS,frozen,E,X,2,100.0
+NBEATS,frozen,E,X,4,100.0
+NBEATS,frozen,E,X,5,100.0
+NBEATS,frozen,E,X,6,100.0
+NBEATS,frozen,T,E,135,not reached
+NBEATS,frozen,T,E,158,not reached
+NBEATS,frozen,T,E,162,not reached
+NBEATS,frozen,T,E,171,not reached
+NBEATS,frozen,T,E,177,not reached
+NBEATS,frozen,T,E,191,10.0
+NBEATS,frozen,T,E,245,not reached
+NBEATS,frozen,T,E,307,not reached
+NBEATS,frozen,T,T,160,1.0
+NBEATS,frozen,T,T,390,1.0
+NBEATS,frozen,T,T,452,1.0
+NBEATS,frozen,T,T,595,1.0
+NBEATS,frozen,T,T,706,1.0
+NBEATS,frozen,T,T,795,1.0
+NBEATS,frozen,T,T,801,1.0
+NBEATS,frozen,T,T,857,1.0
+NBEATS,frozen,T,W,SWDR (W/m�),not reached
+NBEATS,frozen,T,W,Tdew (degC),not reached
+NBEATS,frozen,T,W,rh (%),1.0
+NBEATS,frozen,T,W,rho (g/m**3),not reached
+NBEATS,frozen,T,X,2,100.0
+NBEATS,frozen,T,X,4,not reached
+NBEATS,frozen,T,X,5,not reached
+NBEATS,frozen,T,X,6,not reached
+NBEATS,frozen,W,E,135,not reached
+NBEATS,frozen,W,E,158,not reached
+NBEATS,frozen,W,E,162,not reached
+NBEATS,frozen,W,E,171,not reached
+NBEATS,frozen,W,E,177,not reached
+NBEATS,frozen,W,E,191,10.0
+NBEATS,frozen,W,E,245,not reached
+NBEATS,frozen,W,E,307,not reached
+NBEATS,frozen,W,T,160,not reached
+NBEATS,frozen,W,T,390,not reached
+NBEATS,frozen,W,T,452,not reached
+NBEATS,frozen,W,T,595,not reached
+NBEATS,frozen,W,T,706,not reached
+NBEATS,frozen,W,T,795,not reached
+NBEATS,frozen,W,T,801,not reached
+NBEATS,frozen,W,T,857,not reached
+NBEATS,frozen,W,W,SWDR (W/m�),not reached
+NBEATS,frozen,W,W,Tdew (degC),5.0
+NBEATS,frozen,W,W,rh (%),1.0
+NBEATS,frozen,W,W,rho (g/m**3),5.0
+NBEATS,frozen,W,X,2,10.0
+NBEATS,frozen,W,X,4,10.0
+NBEATS,frozen,W,X,5,10.0
+NBEATS,frozen,W,X,6,10.0
+NBEATS,frozen,X,E,135,not reached
+NBEATS,frozen,X,E,158,not reached
+NBEATS,frozen,X,E,162,not reached
+NBEATS,frozen,X,E,171,not reached
+NBEATS,frozen,X,E,177,not reached
+NBEATS,frozen,X,E,191,not reached
+NBEATS,frozen,X,E,245,not reached
+NBEATS,frozen,X,E,307,not reached
+NBEATS,frozen,X,T,160,not reached
+NBEATS,frozen,X,T,390,not reached
+NBEATS,frozen,X,T,452,not reached
+NBEATS,frozen,X,T,595,not reached
+NBEATS,frozen,X,T,706,not reached
+NBEATS,frozen,X,T,795,not reached
+NBEATS,frozen,X,T,801,not reached
+NBEATS,frozen,X,T,857,not reached
+NBEATS,frozen,X,W,SWDR (W/m�),not reached
+NBEATS,frozen,X,W,Tdew (degC),not reached
+NBEATS,frozen,X,W,rh (%),not reached
+NBEATS,frozen,X,W,rho (g/m**3),not reached
+NBEATS,frozen,X,X,2,10.0
+NBEATS,frozen,X,X,4,10.0
+NBEATS,frozen,X,X,5,25.0
+NBEATS,frozen,X,X,6,10.0
+NBEATS,mmd,E,E,135,1.0
+NBEATS,mmd,E,E,158,1.0
+NBEATS,mmd,E,E,162,1.0
+NBEATS,mmd,E,E,171,1.0
+NBEATS,mmd,E,E,177,1.0
+NBEATS,mmd,E,E,191,1.0
+NBEATS,mmd,E,E,245,1.0
+NBEATS,mmd,E,E,307,1.0
+NBEATS,mmd,E,T,160,1.0
+NBEATS,mmd,E,T,390,1.0
+NBEATS,mmd,E,T,452,1.0
+NBEATS,mmd,E,T,595,1.0
+NBEATS,mmd,E,T,706,1.0
+NBEATS,mmd,E,T,795,1.0
+NBEATS,mmd,E,T,801,1.0
+NBEATS,mmd,E,T,857,1.0
+NBEATS,mmd,E,W,SWDR (W/m�),10.0
+NBEATS,mmd,E,W,Tdew (degC),10.0
+NBEATS,mmd,E,W,rh (%),10.0
+NBEATS,mmd,E,W,rho (g/m**3),10.0
+NBEATS,mmd,E,X,2,10.0
+NBEATS,mmd,E,X,4,100.0
+NBEATS,mmd,E,X,5,100.0
+NBEATS,mmd,E,X,6,10.0
+NBEATS,mmd,T,E,135,10.0
+NBEATS,mmd,T,E,158,10.0
+NBEATS,mmd,T,E,162,10.0
+NBEATS,mmd,T,E,171,10.0
+NBEATS,mmd,T,E,177,10.0
+NBEATS,mmd,T,E,191,10.0
+NBEATS,mmd,T,E,245,10.0
+NBEATS,mmd,T,E,307,10.0
+NBEATS,mmd,T,T,160,1.0
+NBEATS,mmd,T,T,390,1.0
+NBEATS,mmd,T,T,452,1.0
+NBEATS,mmd,T,T,595,1.0
+NBEATS,mmd,T,T,706,1.0
+NBEATS,mmd,T,T,795,1.0
+NBEATS,mmd,T,T,801,1.0
+NBEATS,mmd,T,T,857,1.0
+NBEATS,mmd,T,W,SWDR (W/m�),1.0
+NBEATS,mmd,T,W,Tdew (degC),not reached
+NBEATS,mmd,T,W,rh (%),5.0
+NBEATS,mmd,T,W,rho (g/m**3),10.0
+NBEATS,mmd,T,X,2,100.0
+NBEATS,mmd,T,X,4,10.0
+NBEATS,mmd,T,X,5,100.0
+NBEATS,mmd,T,X,6,10.0
+NBEATS,mmd,W,E,135,10.0
+NBEATS,mmd,W,E,158,not reached
+NBEATS,mmd,W,E,162,not reached
+NBEATS,mmd,W,E,171,10.0
+NBEATS,mmd,W,E,177,not reached
+NBEATS,mmd,W,E,191,10.0
+NBEATS,mmd,W,E,245,not reached
+NBEATS,mmd,W,E,307,not reached
+NBEATS,mmd,W,T,160,not reached
+NBEATS,mmd,W,T,390,not reached
+NBEATS,mmd,W,T,452,10.0
+NBEATS,mmd,W,T,595,not reached
+NBEATS,mmd,W,T,706,not reached
+NBEATS,mmd,W,T,795,not reached
+NBEATS,mmd,W,T,801,10.0
+NBEATS,mmd,W,T,857,10.0
+NBEATS,mmd,W,W,SWDR (W/m�),1.0
+NBEATS,mmd,W,W,Tdew (degC),10.0
+NBEATS,mmd,W,W,rh (%),1.0
+NBEATS,mmd,W,W,rho (g/m**3),5.0
+NBEATS,mmd,W,X,2,10.0
+NBEATS,mmd,W,X,4,10.0
+NBEATS,mmd,W,X,5,10.0
+NBEATS,mmd,W,X,6,10.0
+NBEATS,mmd,X,E,135,not reached
+NBEATS,mmd,X,E,158,not reached
+NBEATS,mmd,X,E,162,not reached
+NBEATS,mmd,X,E,171,not reached
+NBEATS,mmd,X,E,177,not reached
+NBEATS,mmd,X,E,191,1.0
+NBEATS,mmd,X,E,245,not reached
+NBEATS,mmd,X,E,307,not reached
+NBEATS,mmd,X,T,160,not reached
+NBEATS,mmd,X,T,390,not reached
+NBEATS,mmd,X,T,452,10.0
+NBEATS,mmd,X,T,595,not reached
+NBEATS,mmd,X,T,706,not reached
+NBEATS,mmd,X,T,795,not reached
+NBEATS,mmd,X,T,801,not reached
+NBEATS,mmd,X,T,857,100.0
+NBEATS,mmd,X,W,SWDR (W/m�),not reached
+NBEATS,mmd,X,W,Tdew (degC),10.0
+NBEATS,mmd,X,W,rh (%),10.0
+NBEATS,mmd,X,W,rho (g/m**3),10.0
+NBEATS,mmd,X,X,2,10.0
+NBEATS,mmd,X,X,4,10.0
+NBEATS,mmd,X,X,5,10.0
+NBEATS,mmd,X,X,6,10.0
+NBEATS,scratch,_,E,135,1.0
+NBEATS,scratch,_,E,158,1.0
+NBEATS,scratch,_,E,162,25.0
+NBEATS,scratch,_,E,171,1.0
+NBEATS,scratch,_,E,177,25.0
+NBEATS,scratch,_,E,191,5.0
+NBEATS,scratch,_,E,245,1.0
+NBEATS,scratch,_,E,307,25.0
+NBEATS,scratch,_,T,160,1.0
+NBEATS,scratch,_,T,390,1.0
+NBEATS,scratch,_,T,452,1.0
+NBEATS,scratch,_,T,595,1.0
+NBEATS,scratch,_,T,706,1.0
+NBEATS,scratch,_,T,795,1.0
+NBEATS,scratch,_,T,801,1.0
+NBEATS,scratch,_,T,857,1.0
+NBEATS,scratch,_,W,SWDR (W/m�),1.0
+NBEATS,scratch,_,W,Tdew (degC),25.0
+NBEATS,scratch,_,W,rh (%),25.0
+NBEATS,scratch,_,W,rho (g/m**3),10.0
+NBEATS,scratch,_,X,2,10.0
+NBEATS,scratch,_,X,4,100.0
+NBEATS,scratch,_,X,5,25.0
+NBEATS,scratch,_,X,6,10.0
+NBEATS,zero,E,E,135,1.0
+NBEATS,zero,E,E,158,1.0
+NBEATS,zero,E,E,162,1.0
+NBEATS,zero,E,E,171,1.0
+NBEATS,zero,E,E,177,1.0
+NBEATS,zero,E,E,191,1.0
+NBEATS,zero,E,E,245,1.0
+NBEATS,zero,E,E,307,1.0
+NBEATS,zero,E,T,160,not reached
+NBEATS,zero,E,T,390,not reached
+NBEATS,zero,E,T,452,not reached
+NBEATS,zero,E,T,595,not reached
+NBEATS,zero,E,T,706,not reached
+NBEATS,zero,E,T,795,not reached
+NBEATS,zero,E,T,801,not reached
+NBEATS,zero,E,T,857,1.0
+NBEATS,zero,E,W,SWDR (W/m�),1.0
+NBEATS,zero,E,W,Tdew (degC),not reached
+NBEATS,zero,E,W,rh (%),1.0
+NBEATS,zero,E,W,rho (g/m**3),not reached
+NBEATS,zero,E,X,2,not reached
+NBEATS,zero,E,X,4,not reached
+NBEATS,zero,E,X,5,not reached
+NBEATS,zero,E,X,6,not reached
+NBEATS,zero,T,E,135,not reached
+NBEATS,zero,T,E,158,not reached
+NBEATS,zero,T,E,162,not reached
+NBEATS,zero,T,E,171,not reached
+NBEATS,zero,T,E,177,not reached
+NBEATS,zero,T,E,191,not reached
+NBEATS,zero,T,E,245,not reached
+NBEATS,zero,T,E,307,1.0
+NBEATS,zero,T,T,160,1.0
+NBEATS,zero,T,T,390,1.0
+NBEATS,zero,T,T,452,1.0
+NBEATS,zero,T,T,595,1.0
+NBEATS,zero,T,T,706,1.0
+NBEATS,zero,T,T,795,1.0
+NBEATS,zero,T,T,801,1.0
+NBEATS,zero,T,T,857,1.0
+NBEATS,zero,T,W,SWDR (W/m�),1.0
+NBEATS,zero,T,W,Tdew (degC),not reached
+NBEATS,zero,T,W,rh (%),1.0
+NBEATS,zero,T,W,rho (g/m**3),not reached
+NBEATS,zero,T,X,2,not reached
+NBEATS,zero,T,X,4,not reached
+NBEATS,zero,T,X,5,not reached
+NBEATS,zero,T,X,6,not reached
+NBEATS,zero,W,E,135,not reached
+NBEATS,zero,W,E,158,not reached
+NBEATS,zero,W,E,162,not reached
+NBEATS,zero,W,E,171,not reached
+NBEATS,zero,W,E,177,not reached
+NBEATS,zero,W,E,191,not reached
+NBEATS,zero,W,E,245,not reached
+NBEATS,zero,W,E,307,not reached
+NBEATS,zero,W,T,160,not reached
+NBEATS,zero,W,T,390,not reached
+NBEATS,zero,W,T,452,not reached
+NBEATS,zero,W,T,595,not reached
+NBEATS,zero,W,T,706,not reached
+NBEATS,zero,W,T,795,not reached
+NBEATS,zero,W,T,801,not reached
+NBEATS,zero,W,T,857,not reached
+NBEATS,zero,W,W,SWDR (W/m�),not reached
+NBEATS,zero,W,W,Tdew (degC),1.0
+NBEATS,zero,W,W,rh (%),not reached
+NBEATS,zero,W,W,rho (g/m**3),1.0
+NBEATS,zero,W,X,2,1.0
+NBEATS,zero,W,X,4,1.0
+NBEATS,zero,W,X,5,1.0
+NBEATS,zero,W,X,6,1.0
+NBEATS,zero,X,E,135,not reached
+NBEATS,zero,X,E,158,not reached
+NBEATS,zero,X,E,162,not reached
+NBEATS,zero,X,E,171,not reached
+NBEATS,zero,X,E,177,not reached
+NBEATS,zero,X,E,191,not reached
+NBEATS,zero,X,E,245,not reached
+NBEATS,zero,X,E,307,not reached
+NBEATS,zero,X,T,160,not reached
+NBEATS,zero,X,T,390,not reached
+NBEATS,zero,X,T,452,not reached
+NBEATS,zero,X,T,595,not reached
+NBEATS,zero,X,T,706,not reached
+NBEATS,zero,X,T,795,not reached
+NBEATS,zero,X,T,801,not reached
+NBEATS,zero,X,T,857,not reached
+NBEATS,zero,X,W,SWDR (W/m�),not reached
+NBEATS,zero,X,W,Tdew (degC),not reached
+NBEATS,zero,X,W,rh (%),not reached
+NBEATS,zero,X,W,rho (g/m**3),not reached
+NBEATS,zero,X,X,2,not reached
+NBEATS,zero,X,X,4,1.0
+NBEATS,zero,X,X,5,not reached
+NBEATS,zero,X,X,6,not reached
+TCN,control,E,E,135,10.0
+TCN,control,E,E,158,10.0
+TCN,control,E,E,162,10.0
+TCN,control,E,E,171,10.0
+TCN,control,E,E,177,10.0
+TCN,control,E,E,191,10.0
+TCN,control,E,E,245,10.0
+TCN,control,E,E,307,10.0
+TCN,control,T,T,160,10.0
+TCN,control,T,T,390,10.0
+TCN,control,T,T,452,10.0
+TCN,control,T,T,595,10.0
+TCN,control,T,T,706,10.0
+TCN,control,T,T,795,10.0
+TCN,control,T,T,801,10.0
+TCN,control,T,T,857,10.0
+TCN,control,W,W,SWDR (W/m�),10.0
+TCN,control,W,W,Tdew (degC),10.0
+TCN,control,W,W,rh (%),10.0
+TCN,control,W,W,rho (g/m**3),10.0
+TCN,control,X,X,2,10.0
+TCN,control,X,X,4,not reached
+TCN,control,X,X,5,10.0
+TCN,control,X,X,6,10.0
+TCN,fine,E,E,135,1.0
+TCN,fine,E,E,158,1.0
+TCN,fine,E,E,162,1.0
+TCN,fine,E,E,171,1.0
+TCN,fine,E,E,177,1.0
+TCN,fine,E,E,191,1.0
+TCN,fine,E,E,245,1.0
+TCN,fine,E,E,307,1.0
+TCN,fine,E,T,160,1.0
+TCN,fine,E,T,390,1.0
+TCN,fine,E,T,452,1.0
+TCN,fine,E,T,595,1.0
+TCN,fine,E,T,706,1.0
+TCN,fine,E,T,795,1.0
+TCN,fine,E,T,801,1.0
+TCN,fine,E,T,857,1.0
+TCN,fine,E,W,SWDR (W/m�),10.0
+TCN,fine,E,W,Tdew (degC),10.0
+TCN,fine,E,W,rh (%),10.0
+TCN,fine,E,W,rho (g/m**3),10.0
+TCN,fine,E,X,2,100.0
+TCN,fine,E,X,4,not reached
+TCN,fine,E,X,5,100.0
+TCN,fine,E,X,6,100.0
+TCN,fine,E0,E,135,10.0
+TCN,fine,E0,E,158,10.0
+TCN,fine,E0,E,162,10.0
+TCN,fine,E0,E,171,10.0
+TCN,fine,E0,E,177,10.0
+TCN,fine,E0,E,191,10.0
+TCN,fine,E0,E,245,10.0
+TCN,fine,E0,E,307,10.0
+TCN,fine,E0,T,160,10.0
+TCN,fine,E0,T,390,10.0
+TCN,fine,E0,T,452,10.0
+TCN,fine,E0,T,595,10.0
+TCN,fine,E0,T,706,10.0
+TCN,fine,E0,T,795,10.0
+TCN,fine,E0,T,801,10.0
+TCN,fine,E0,T,857,10.0
+TCN,fine,E0,W,SWDR (W/m�),10.0
+TCN,fine,E0,W,Tdew (degC),not reached
+TCN,fine,E0,W,rh (%),10.0
+TCN,fine,E0,W,rho (g/m**3),not reached
+TCN,fine,E0,X,2,not reached
+TCN,fine,E0,X,4,not reached
+TCN,fine,E0,X,5,not reached
+TCN,fine,E0,X,6,not reached
+TCN,fine,E1,E,135,10.0
+TCN,fine,E1,E,158,10.0
+TCN,fine,E1,E,162,10.0
+TCN,fine,E1,E,171,10.0
+TCN,fine,E1,E,177,10.0
+TCN,fine,E1,E,191,10.0
+TCN,fine,E1,E,245,10.0
+TCN,fine,E1,E,307,10.0
+TCN,fine,E1,T,160,10.0
+TCN,fine,E1,T,390,10.0
+TCN,fine,E1,T,452,10.0
+TCN,fine,E1,T,595,10.0
+TCN,fine,E1,T,706,10.0
+TCN,fine,E1,T,795,10.0
+TCN,fine,E1,T,801,10.0
+TCN,fine,E1,T,857,10.0
+TCN,fine,E1,W,SWDR (W/m�),10.0
+TCN,fine,E1,W,Tdew (degC),10.0
+TCN,fine,E1,W,rh (%),10.0
+TCN,fine,E1,W,rho (g/m**3),10.0
+TCN,fine,E1,X,2,not reached
+TCN,fine,E1,X,4,not reached
+TCN,fine,E1,X,5,not reached
+TCN,fine,E1,X,6,not reached
+TCN,fine,E2,E,135,10.0
+TCN,fine,E2,E,158,10.0
+TCN,fine,E2,E,162,10.0
+TCN,fine,E2,E,171,10.0
+TCN,fine,E2,E,177,10.0
+TCN,fine,E2,E,191,10.0
+TCN,fine,E2,E,245,10.0
+TCN,fine,E2,E,307,10.0
+TCN,fine,E2,T,160,10.0
+TCN,fine,E2,T,390,10.0
+TCN,fine,E2,T,452,10.0
+TCN,fine,E2,T,595,10.0
+TCN,fine,E2,T,706,10.0
+TCN,fine,E2,T,795,10.0
+TCN,fine,E2,T,801,10.0
+TCN,fine,E2,T,857,10.0
+TCN,fine,E2,W,SWDR (W/m�),10.0
+TCN,fine,E2,W,Tdew (degC),10.0
+TCN,fine,E2,W,rh (%),10.0
+TCN,fine,E2,W,rho (g/m**3),10.0
+TCN,fine,E2,X,2,not reached
+TCN,fine,E2,X,4,not reached
+TCN,fine,E2,X,5,not reached
+TCN,fine,E2,X,6,not reached
+TCN,fine,E3,E,135,10.0
+TCN,fine,E3,E,158,10.0
+TCN,fine,E3,E,162,10.0
+TCN,fine,E3,E,171,10.0
+TCN,fine,E3,E,177,10.0
+TCN,fine,E3,E,191,10.0
+TCN,fine,E3,E,245,10.0
+TCN,fine,E3,E,307,10.0
+TCN,fine,E3,T,160,10.0
+TCN,fine,E3,T,390,10.0
+TCN,fine,E3,T,452,10.0
+TCN,fine,E3,T,595,10.0
+TCN,fine,E3,T,706,10.0
+TCN,fine,E3,T,795,10.0
+TCN,fine,E3,T,801,10.0
+TCN,fine,E3,T,857,10.0
+TCN,fine,E3,W,SWDR (W/m�),10.0
+TCN,fine,E3,W,Tdew (degC),not reached
+TCN,fine,E3,W,rh (%),not reached
+TCN,fine,E3,W,rho (g/m**3),not reached
+TCN,fine,E3,X,2,not reached
+TCN,fine,E3,X,4,not reached
+TCN,fine,E3,X,5,not reached
+TCN,fine,E3,X,6,not reached
+TCN,fine,T,E,135,10.0
+TCN,fine,T,E,158,10.0
+TCN,fine,T,E,162,10.0
+TCN,fine,T,E,171,10.0
+TCN,fine,T,E,177,10.0
+TCN,fine,T,E,191,10.0
+TCN,fine,T,E,245,10.0
+TCN,fine,T,E,307,10.0
+TCN,fine,T,T,160,1.0
+TCN,fine,T,T,390,1.0
+TCN,fine,T,T,452,1.0
+TCN,fine,T,T,595,1.0
+TCN,fine,T,T,706,1.0
+TCN,fine,T,T,795,1.0
+TCN,fine,T,T,801,1.0
+TCN,fine,T,T,857,1.0
+TCN,fine,T,W,SWDR (W/m�),1.0
+TCN,fine,T,W,Tdew (degC),100.0
+TCN,fine,T,W,rh (%),1.0
+TCN,fine,T,W,rho (g/m**3),100.0
+TCN,fine,T,X,2,not reached
+TCN,fine,T,X,4,100.0
+TCN,fine,T,X,5,not reached
+TCN,fine,T,X,6,100.0
+TCN,fine,T0,E,135,10.0
+TCN,fine,T0,E,158,10.0
+TCN,fine,T0,E,162,10.0
+TCN,fine,T0,E,171,10.0
+TCN,fine,T0,E,177,10.0
+TCN,fine,T0,E,191,10.0
+TCN,fine,T0,E,245,10.0
+TCN,fine,T0,E,307,10.0
+TCN,fine,T0,T,160,10.0
+TCN,fine,T0,T,390,10.0
+TCN,fine,T0,T,452,10.0
+TCN,fine,T0,T,595,10.0
+TCN,fine,T0,T,706,10.0
+TCN,fine,T0,T,795,10.0
+TCN,fine,T0,T,801,10.0
+TCN,fine,T0,T,857,10.0
+TCN,fine,T0,W,SWDR (W/m�),10.0
+TCN,fine,T0,W,Tdew (degC),not reached
+TCN,fine,T0,W,rh (%),10.0
+TCN,fine,T0,W,rho (g/m**3),not reached
+TCN,fine,T0,X,2,not reached
+TCN,fine,T0,X,4,not reached
+TCN,fine,T0,X,5,not reached
+TCN,fine,T0,X,6,not reached
+TCN,fine,T1,E,135,10.0
+TCN,fine,T1,E,158,10.0
+TCN,fine,T1,E,162,10.0
+TCN,fine,T1,E,171,10.0
+TCN,fine,T1,E,177,10.0
+TCN,fine,T1,E,191,10.0
+TCN,fine,T1,E,245,10.0
+TCN,fine,T1,E,307,10.0
+TCN,fine,T1,T,160,10.0
+TCN,fine,T1,T,390,10.0
+TCN,fine,T1,T,452,10.0
+TCN,fine,T1,T,595,10.0
+TCN,fine,T1,T,706,10.0
+TCN,fine,T1,T,795,10.0
+TCN,fine,T1,T,801,10.0
+TCN,fine,T1,T,857,10.0
+TCN,fine,T1,W,SWDR (W/m�),10.0
+TCN,fine,T1,W,Tdew (degC),not reached
+TCN,fine,T1,W,rh (%),10.0
+TCN,fine,T1,W,rho (g/m**3),10.0
+TCN,fine,T1,X,2,not reached
+TCN,fine,T1,X,4,not reached
+TCN,fine,T1,X,5,not reached
+TCN,fine,T1,X,6,not reached
+TCN,fine,T2,E,135,10.0
+TCN,fine,T2,E,158,10.0
+TCN,fine,T2,E,162,10.0
+TCN,fine,T2,E,171,10.0
+TCN,fine,T2,E,177,10.0
+TCN,fine,T2,E,191,10.0
+TCN,fine,T2,E,245,10.0
+TCN,fine,T2,E,307,10.0
+TCN,fine,T2,T,160,10.0
+TCN,fine,T2,T,390,10.0
+TCN,fine,T2,T,452,10.0
+TCN,fine,T2,T,595,10.0
+TCN,fine,T2,T,706,10.0
+TCN,fine,T2,T,795,10.0
+TCN,fine,T2,T,801,10.0
+TCN,fine,T2,T,857,10.0
+TCN,fine,T2,W,SWDR (W/m�),10.0
+TCN,fine,T2,W,Tdew (degC),not reached
+TCN,fine,T2,W,rh (%),10.0
+TCN,fine,T2,W,rho (g/m**3),not reached
+TCN,fine,T2,X,2,not reached
+TCN,fine,T2,X,4,not reached
+TCN,fine,T2,X,5,not reached
+TCN,fine,T2,X,6,not reached
+TCN,fine,T3,E,135,10.0
+TCN,fine,T3,E,158,10.0
+TCN,fine,T3,E,162,10.0
+TCN,fine,T3,E,171,10.0
+TCN,fine,T3,E,177,10.0
+TCN,fine,T3,E,191,10.0
+TCN,fine,T3,E,245,10.0
+TCN,fine,T3,E,307,10.0
+TCN,fine,T3,T,160,10.0
+TCN,fine,T3,T,390,10.0
+TCN,fine,T3,T,452,10.0
+TCN,fine,T3,T,595,10.0
+TCN,fine,T3,T,706,10.0
+TCN,fine,T3,T,795,10.0
+TCN,fine,T3,T,801,10.0
+TCN,fine,T3,T,857,10.0
+TCN,fine,T3,W,SWDR (W/m�),10.0
+TCN,fine,T3,W,Tdew (degC),not reached
+TCN,fine,T3,W,rh (%),10.0
+TCN,fine,T3,W,rho (g/m**3),not reached
+TCN,fine,T3,X,2,not reached
+TCN,fine,T3,X,4,not reached
+TCN,fine,T3,X,5,not reached
+TCN,fine,T3,X,6,not reached
+TCN,fine,W,E,135,10.0
+TCN,fine,W,E,158,10.0
+TCN,fine,W,E,162,not reached
+TCN,fine,W,E,171,10.0
+TCN,fine,W,E,177,not reached
+TCN,fine,W,E,191,10.0
+TCN,fine,W,E,245,100.0
+TCN,fine,W,E,307,10.0
+TCN,fine,W,T,160,not reached
+TCN,fine,W,T,390,not reached
+TCN,fine,W,T,452,10.0
+TCN,fine,W,T,595,10.0
+TCN,fine,W,T,706,not reached
+TCN,fine,W,T,795,not reached
+TCN,fine,W,T,801,not reached
+TCN,fine,W,T,857,10.0
+TCN,fine,W,W,SWDR (W/m�),1.0
+TCN,fine,W,W,Tdew (degC),5.0
+TCN,fine,W,W,rh (%),1.0
+TCN,fine,W,W,rho (g/m**3),1.0
+TCN,fine,W,X,2,5.0
+TCN,fine,W,X,4,10.0
+TCN,fine,W,X,5,5.0
+TCN,fine,W,X,6,5.0
+TCN,fine,X,E,135,not reached
+TCN,fine,X,E,158,not reached
+TCN,fine,X,E,162,not reached
+TCN,fine,X,E,171,not reached
+TCN,fine,X,E,177,not reached
+TCN,fine,X,E,191,not reached
+TCN,fine,X,E,245,not reached
+TCN,fine,X,E,307,not reached
+TCN,fine,X,T,160,not reached
+TCN,fine,X,T,390,not reached
+TCN,fine,X,T,452,not reached
+TCN,fine,X,T,595,not reached
+TCN,fine,X,T,706,not reached
+TCN,fine,X,T,795,not reached
+TCN,fine,X,T,801,not reached
+TCN,fine,X,T,857,not reached
+TCN,fine,X,W,SWDR (W/m�),not reached
+TCN,fine,X,W,Tdew (degC),10.0
+TCN,fine,X,W,rh (%),10.0
+TCN,fine,X,W,rho (g/m**3),10.0
+TCN,fine,X,X,2,5.0
+TCN,fine,X,X,4,not reached
+TCN,fine,X,X,5,5.0
+TCN,fine,X,X,6,5.0
+TCN,frozen,E,E,135,not reached
+TCN,frozen,E,E,158,not reached
+TCN,frozen,E,E,162,not reached
+TCN,frozen,E,E,171,not reached
+TCN,frozen,E,E,177,not reached
+TCN,frozen,E,E,191,not reached
+TCN,frozen,E,E,245,not reached
+TCN,frozen,E,E,307,not reached
+TCN,frozen,E,T,160,not reached
+TCN,frozen,E,T,390,not reached
+TCN,frozen,E,T,452,not reached
+TCN,frozen,E,T,595,not reached
+TCN,frozen,E,T,706,not reached
+TCN,frozen,E,T,795,not reached
+TCN,frozen,E,T,801,not reached
+TCN,frozen,E,T,857,not reached
+TCN,frozen,E,W,SWDR (W/m�),not reached
+TCN,frozen,E,W,Tdew (degC),not reached
+TCN,frozen,E,W,rh (%),not reached
+TCN,frozen,E,W,rho (g/m**3),not reached
+TCN,frozen,E,X,2,not reached
+TCN,frozen,E,X,4,not reached
+TCN,frozen,E,X,5,not reached
+TCN,frozen,E,X,6,not reached
+TCN,frozen,T,E,135,not reached
+TCN,frozen,T,E,158,not reached
+TCN,frozen,T,E,162,not reached
+TCN,frozen,T,E,171,not reached
+TCN,frozen,T,E,177,not reached
+TCN,frozen,T,E,191,not reached
+TCN,frozen,T,E,245,not reached
+TCN,frozen,T,E,307,not reached
+TCN,frozen,T,T,160,not reached
+TCN,frozen,T,T,390,not reached
+TCN,frozen,T,T,452,not reached
+TCN,frozen,T,T,595,not reached
+TCN,frozen,T,T,706,not reached
+TCN,frozen,T,T,795,not reached
+TCN,frozen,T,T,801,not reached
+TCN,frozen,T,T,857,not reached
+TCN,frozen,T,W,SWDR (W/m�),not reached
+TCN,frozen,T,W,Tdew (degC),not reached
+TCN,frozen,T,W,rh (%),not reached
+TCN,frozen,T,W,rho (g/m**3),not reached
+TCN,frozen,T,X,2,not reached
+TCN,frozen,T,X,4,not reached
+TCN,frozen,T,X,5,not reached
+TCN,frozen,T,X,6,not reached
+TCN,frozen,W,E,135,not reached
+TCN,frozen,W,E,158,not reached
+TCN,frozen,W,E,162,not reached
+TCN,frozen,W,E,171,not reached
+TCN,frozen,W,E,177,not reached
+TCN,frozen,W,E,191,not reached
+TCN,frozen,W,E,245,not reached
+TCN,frozen,W,E,307,not reached
+TCN,frozen,W,T,160,not reached
+TCN,frozen,W,T,390,not reached
+TCN,frozen,W,T,452,not reached
+TCN,frozen,W,T,595,not reached
+TCN,frozen,W,T,706,not reached
+TCN,frozen,W,T,795,not reached
+TCN,frozen,W,T,801,not reached
+TCN,frozen,W,T,857,not reached
+TCN,frozen,W,W,SWDR (W/m�),100.0
+TCN,frozen,W,W,Tdew (degC),5.0
+TCN,frozen,W,W,rh (%),1.0
+TCN,frozen,W,W,rho (g/m**3),100.0
+TCN,frozen,W,X,2,1.0
+TCN,frozen,W,X,4,50.0
+TCN,frozen,W,X,5,1.0
+TCN,frozen,W,X,6,10.0
+TCN,frozen,X,E,135,not reached
+TCN,frozen,X,E,158,not reached
+TCN,frozen,X,E,162,not reached
+TCN,frozen,X,E,171,not reached
+TCN,frozen,X,E,177,not reached
+TCN,frozen,X,E,191,not reached
+TCN,frozen,X,E,245,not reached
+TCN,frozen,X,E,307,not reached
+TCN,frozen,X,T,160,not reached
+TCN,frozen,X,T,390,not reached
+TCN,frozen,X,T,452,not reached
+TCN,frozen,X,T,595,not reached
+TCN,frozen,X,T,706,not reached
+TCN,frozen,X,T,795,not reached
+TCN,frozen,X,T,801,not reached
+TCN,frozen,X,T,857,not reached
+TCN,frozen,X,W,SWDR (W/m�),not reached
+TCN,frozen,X,W,Tdew (degC),not reached
+TCN,frozen,X,W,rh (%),not reached
+TCN,frozen,X,W,rho (g/m**3),not reached
+TCN,frozen,X,X,2,1.0
+TCN,frozen,X,X,4,not reached
+TCN,frozen,X,X,5,1.0
+TCN,frozen,X,X,6,1.0
+TCN,long,_,E,135,10.0
+TCN,long,_,E,158,10.0
+TCN,long,_,E,162,10.0
+TCN,long,_,E,171,10.0
+TCN,long,_,E,177,10.0
+TCN,long,_,E,191,10.0
+TCN,long,_,E,245,10.0
+TCN,long,_,E,307,10.0
+TCN,long,_,T,160,10.0
+TCN,long,_,T,390,10.0
+TCN,long,_,T,452,10.0
+TCN,long,_,T,595,10.0
+TCN,long,_,T,706,10.0
+TCN,long,_,T,795,10.0
+TCN,long,_,T,801,10.0
+TCN,long,_,T,857,10.0
+TCN,long,_,W,SWDR (W/m�),10.0
+TCN,long,_,W,Tdew (degC),not reached
+TCN,long,_,W,rh (%),not reached
+TCN,long,_,W,rho (g/m**3),not reached
+TCN,long,_,X,2,not reached
+TCN,long,_,X,4,not reached
+TCN,long,_,X,5,not reached
+TCN,long,_,X,6,not reached
+TCN,mmd,E,E,135,1.0
+TCN,mmd,E,E,158,1.0
+TCN,mmd,E,E,162,1.0
+TCN,mmd,E,E,171,1.0
+TCN,mmd,E,E,177,1.0
+TCN,mmd,E,E,191,1.0
+TCN,mmd,E,E,245,1.0
+TCN,mmd,E,E,307,1.0
+TCN,mmd,E,T,160,1.0
+TCN,mmd,E,T,390,1.0
+TCN,mmd,E,T,452,1.0
+TCN,mmd,E,T,595,1.0
+TCN,mmd,E,T,706,1.0
+TCN,mmd,E,T,795,1.0
+TCN,mmd,E,T,801,1.0
+TCN,mmd,E,T,857,1.0
+TCN,mmd,E,W,SWDR (W/m�),10.0
+TCN,mmd,E,W,Tdew (degC),10.0
+TCN,mmd,E,W,rh (%),10.0
+TCN,mmd,E,W,rho (g/m**3),10.0
+TCN,mmd,E,X,2,100.0
+TCN,mmd,E,X,4,not reached
+TCN,mmd,E,X,5,100.0
+TCN,mmd,E,X,6,100.0
+TCN,mmd,T,E,135,10.0
+TCN,mmd,T,E,158,10.0
+TCN,mmd,T,E,162,10.0
+TCN,mmd,T,E,171,10.0
+TCN,mmd,T,E,177,10.0
+TCN,mmd,T,E,191,10.0
+TCN,mmd,T,E,245,10.0
+TCN,mmd,T,E,307,10.0
+TCN,mmd,T,T,160,1.0
+TCN,mmd,T,T,390,1.0
+TCN,mmd,T,T,452,1.0
+TCN,mmd,T,T,595,1.0
+TCN,mmd,T,T,706,1.0
+TCN,mmd,T,T,795,1.0
+TCN,mmd,T,T,801,1.0
+TCN,mmd,T,T,857,1.0
+TCN,mmd,T,W,SWDR (W/m�),1.0
+TCN,mmd,T,W,Tdew (degC),100.0
+TCN,mmd,T,W,rh (%),1.0
+TCN,mmd,T,W,rho (g/m**3),100.0
+TCN,mmd,T,X,2,not reached
+TCN,mmd,T,X,4,100.0
+TCN,mmd,T,X,5,not reached
+TCN,mmd,T,X,6,100.0
+TCN,mmd,W,E,135,10.0
+TCN,mmd,W,E,158,10.0
+TCN,mmd,W,E,162,not reached
+TCN,mmd,W,E,171,10.0
+TCN,mmd,W,E,177,not reached
+TCN,mmd,W,E,191,10.0
+TCN,mmd,W,E,245,100.0
+TCN,mmd,W,E,307,10.0
+TCN,mmd,W,T,160,not reached
+TCN,mmd,W,T,390,not reached
+TCN,mmd,W,T,452,10.0
+TCN,mmd,W,T,595,10.0
+TCN,mmd,W,T,706,not reached
+TCN,mmd,W,T,795,not reached
+TCN,mmd,W,T,801,not reached
+TCN,mmd,W,T,857,10.0
+TCN,mmd,W,W,SWDR (W/m�),1.0
+TCN,mmd,W,W,Tdew (degC),5.0
+TCN,mmd,W,W,rh (%),1.0
+TCN,mmd,W,W,rho (g/m**3),1.0
+TCN,mmd,W,X,2,5.0
+TCN,mmd,W,X,4,10.0
+TCN,mmd,W,X,5,5.0
+TCN,mmd,W,X,6,5.0
+TCN,mmd,X,E,135,not reached
+TCN,mmd,X,E,158,not reached
+TCN,mmd,X,E,162,not reached
+TCN,mmd,X,E,171,not reached
+TCN,mmd,X,E,177,not reached
+TCN,mmd,X,E,191,not reached
+TCN,mmd,X,E,245,not reached
+TCN,mmd,X,E,307,not reached
+TCN,mmd,X,T,160,not reached
+TCN,mmd,X,T,390,not reached
+TCN,mmd,X,T,452,not reached
+TCN,mmd,X,T,595,not reached
+TCN,mmd,X,T,706,not reached
+TCN,mmd,X,T,795,not reached
+TCN,mmd,X,T,801,not reached
+TCN,mmd,X,T,857,not reached
+TCN,mmd,X,W,SWDR (W/m�),not reached
+TCN,mmd,X,W,Tdew (degC),10.0
+TCN,mmd,X,W,rh (%),10.0
+TCN,mmd,X,W,rho (g/m**3),10.0
+TCN,mmd,X,X,2,5.0
+TCN,mmd,X,X,4,not reached
+TCN,mmd,X,X,5,5.0
+TCN,mmd,X,X,6,5.0
+TCN,scratch,_,E,135,1.0
+TCN,scratch,_,E,158,100.0
+TCN,scratch,_,E,162,1.0
+TCN,scratch,_,E,171,1.0
+TCN,scratch,_,E,177,50.0
+TCN,scratch,_,E,191,5.0
+TCN,scratch,_,E,245,25.0
+TCN,scratch,_,E,307,25.0
+TCN,scratch,_,T,160,1.0
+TCN,scratch,_,T,390,1.0
+TCN,scratch,_,T,452,100.0
+TCN,scratch,_,T,595,1.0
+TCN,scratch,_,T,706,5.0
+TCN,scratch,_,T,795,1.0
+TCN,scratch,_,T,801,1.0
+TCN,scratch,_,T,857,5.0
+TCN,scratch,_,W,SWDR (W/m�),10.0
+TCN,scratch,_,W,Tdew (degC),100.0
+TCN,scratch,_,W,rh (%),25.0
+TCN,scratch,_,W,rho (g/m**3),100.0
+TCN,scratch,_,X,2,100.0
+TCN,scratch,_,X,4,100.0
+TCN,scratch,_,X,5,100.0
+TCN,scratch,_,X,6,100.0
+TCN,zero,E,E,135,1.0
+TCN,zero,E,E,158,1.0
+TCN,zero,E,E,162,1.0
+TCN,zero,E,E,171,1.0
+TCN,zero,E,E,177,1.0
+TCN,zero,E,E,191,1.0
+TCN,zero,E,E,245,1.0
+TCN,zero,E,E,307,1.0
+TCN,zero,E,T,160,not reached
+TCN,zero,E,T,390,not reached
+TCN,zero,E,T,452,not reached
+TCN,zero,E,T,595,not reached
+TCN,zero,E,T,706,1.0
+TCN,zero,E,T,795,not reached
+TCN,zero,E,T,801,not reached
+TCN,zero,E,T,857,1.0
+TCN,zero,E,W,SWDR (W/m�),1.0
+TCN,zero,E,W,Tdew (degC),not reached
+TCN,zero,E,W,rh (%),1.0
+TCN,zero,E,W,rho (g/m**3),not reached
+TCN,zero,E,X,2,not reached
+TCN,zero,E,X,4,not reached
+TCN,zero,E,X,5,not reached
+TCN,zero,E,X,6,not reached
+TCN,zero,T,E,135,1.0
+TCN,zero,T,E,158,1.0
+TCN,zero,T,E,162,not reached
+TCN,zero,T,E,171,1.0
+TCN,zero,T,E,177,not reached
+TCN,zero,T,E,191,1.0
+TCN,zero,T,E,245,1.0
+TCN,zero,T,E,307,1.0
+TCN,zero,T,T,160,1.0
+TCN,zero,T,T,390,1.0
+TCN,zero,T,T,452,1.0
+TCN,zero,T,T,595,1.0
+TCN,zero,T,T,706,1.0
+TCN,zero,T,T,795,1.0
+TCN,zero,T,T,801,1.0
+TCN,zero,T,T,857,1.0
+TCN,zero,T,W,SWDR (W/m�),1.0
+TCN,zero,T,W,Tdew (degC),not reached
+TCN,zero,T,W,rh (%),1.0
+TCN,zero,T,W,rho (g/m**3),not reached
+TCN,zero,T,X,2,not reached
+TCN,zero,T,X,4,not reached
+TCN,zero,T,X,5,not reached
+TCN,zero,T,X,6,not reached
+TCN,zero,W,E,135,not reached
+TCN,zero,W,E,158,not reached
+TCN,zero,W,E,162,not reached
+TCN,zero,W,E,171,not reached
+TCN,zero,W,E,177,not reached
+TCN,zero,W,E,191,not reached
+TCN,zero,W,E,245,not reached
+TCN,zero,W,E,307,not reached
+TCN,zero,W,T,160,not reached
+TCN,zero,W,T,390,not reached
+TCN,zero,W,T,452,not reached
+TCN,zero,W,T,595,not reached
+TCN,zero,W,T,706,not reached
+TCN,zero,W,T,795,not reached
+TCN,zero,W,T,801,not reached
+TCN,zero,W,T,857,not reached
+TCN,zero,W,W,SWDR (W/m�),not reached
+TCN,zero,W,W,Tdew (degC),1.0
+TCN,zero,W,W,rh (%),1.0
+TCN,zero,W,W,rho (g/m**3),1.0
+TCN,zero,W,X,2,1.0
+TCN,zero,W,X,4,1.0
+TCN,zero,W,X,5,1.0
+TCN,zero,W,X,6,1.0
+TCN,zero,X,E,135,not reached
+TCN,zero,X,E,158,not reached
+TCN,zero,X,E,162,not reached
+TCN,zero,X,E,171,not reached
+TCN,zero,X,E,177,not reached
+TCN,zero,X,E,191,not reached
+TCN,zero,X,E,245,not reached
+TCN,zero,X,E,307,not reached
+TCN,zero,X,T,160,not reached
+TCN,zero,X,T,390,not reached
+TCN,zero,X,T,452,not reached
+TCN,zero,X,T,595,not reached
+TCN,zero,X,T,706,not reached
+TCN,zero,X,T,795,not reached
+TCN,zero,X,T,801,not reached
+TCN,zero,X,T,857,not reached
+TCN,zero,X,W,SWDR (W/m�),not reached
+TCN,zero,X,W,Tdew (degC),1.0
+TCN,zero,X,W,rh (%),not reached
+TCN,zero,X,W,rho (g/m**3),1.0
+TCN,zero,X,X,2,1.0
+TCN,zero,X,X,4,not reached
+TCN,zero,X,X,5,1.0
+TCN,zero,X,X,6,1.0

@@ -1,0 +1,16 @@
+{
+  "identical_arrays": 2348,
+  "digest": "74364fc56a9a082c37496c0bcf789a7abac35923e1c86989b7ad5b683160eb00",
+  "identical_files": {
+    "runs/plan.csv": "b3007ab99c500577a25b5a42c84efe36c6dc8495c1f43e4520a31a763d7c0117",
+    "runs/rank.csv": "b7a40131afed14d797fed17a126aa3eab655cb80090779440204241f476b0294",
+    "results/series.csv": "98d1a8f1fb133c5aaedfd68ec122a061cfe105c6fe97f6b3afe96122a456c23a",
+    "results/horizons.csv": "32fb6e786fd1cdf10672a9e8a4aeb3afc981b9d00913a302bc32cf579c53f787",
+    "results/selection.csv": "219ce5406c532c33c5d9f4f6d0d70f6e2a39d66bef557ec5dc5a6a77d144d7a6",
+    "results/learning.csv": "2ff9553445ec180e01d7ae1bf340c50f7182a127f562863a12594960567df1b3",
+    "results/transfer.csv": "ec226d071abbcbd192cefb344ba885f59f3298da4a46f10e3aba9453be4927f7",
+    "results/thresholds.csv": "5244e871f44e3bb7ef39090962172794b448a36ac06154f34e4c1ccc6068dcb7"
+  },
+  "environment": "Independent CPython 3.11 venv, pip install -r requirements-lock.txt, pip install -e . --no-deps, four workers, empty task cache, same verified inputs",
+  "task_count": 2372
+}

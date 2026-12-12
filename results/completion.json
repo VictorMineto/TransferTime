@@ -1,0 +1,134 @@
+{
+  "profile": "full",
+  "status": "verified",
+  "planned": 2375,
+  "succeeded": 2375,
+  "invalid": 0,
+  "missing": 0,
+  "commands": [
+    "python -m pip install -r requirements-lock.txt",
+    "python -m pip install -e . --no-deps",
+    "python -m pytest -q",
+    "python -m transfertime.cli plan --profile full",
+    "python -m transfertime.cli run --profile full --resume",
+    "python -m transfertime.cli report --profile full",
+    "python -m transfertime.cli verify --profile full",
+    "python -m transfertime.pilot",
+    "python scripts/notebooks.py",
+    "python scripts/check_browser.py",
+    "python scripts/plateau.py"
+  ],
+  "steps": {
+    "adaptation": {
+      "status": "measured",
+      "count": 1836,
+      "proof": "runs/weights.json and results/cost.csv"
+    },
+    "baseline": {
+      "status": "measured",
+      "count": 104,
+      "proof": "runs/weights.json and results/cost.csv"
+    },
+    "inference": {
+      "status": "measured",
+      "count": 144,
+      "proof": "runs/weights.json and results/cost.csv"
+    },
+    "pretraining": {
+      "status": "measured",
+      "count": 60,
+      "proof": "runs/weights.json and results/cost.csv"
+    },
+    "training": {
+      "status": "measured",
+      "count": 228,
+      "proof": "runs/weights.json and results/cost.csv"
+    },
+    "A": {
+      "status": "measured",
+      "count": 1,
+      "proof": "results/thresholds.csv"
+    },
+    "B": {
+      "status": "measured",
+      "count": 1,
+      "proof": "results/transfer.csv"
+    },
+    "C": {
+      "status": "measured",
+      "count": 1,
+      "proof": "results/selection.csv"
+    },
+    "datasets": {
+      "status": "recorded",
+      "proof": "data/manifest.json"
+    },
+    "protocol": {
+      "status": "recorded",
+      "proof": "runs/freeze.json"
+    },
+    "blind_selection": {
+      "status": "recorded",
+      "proof": "runs/blind.json"
+    },
+    "report": {
+      "status": "recorded",
+      "proof": "runs/artifacts.json"
+    },
+    "tests": {
+      "status": "recorded",
+      "proof": "runs/pytest.txt"
+    },
+    "browser": {
+      "status": "recorded",
+      "proof": "runs/browser.json"
+    },
+    "notebooks": {
+      "status": "recorded",
+      "proof": "runs/notebooks.json"
+    },
+    "replication": {
+      "status": "recorded",
+      "proof": "runs/replication.json"
+    },
+    "literature": {
+      "status": "recorded",
+      "proof": "docs/literature.md"
+    },
+    "interview": {
+      "status": "recorded",
+      "proof": "docs/interview_fr.md"
+    },
+    "inspection": {
+      "status": "recorded",
+      "proof": "runs/inspection.md"
+    },
+    "packaging": {
+      "status": "recorded",
+      "proof": "runs/archive-check.json"
+    },
+    "exploratory_extension": {
+      "status": "measured",
+      "count": 6,
+      "proof": "results/plateau.csv",
+      "included_in_plan": false
+    }
+  },
+  "environment": {
+    "python": "3.11.18 (main, Dec  1 2026, 15:54:26) [Clang 23.1.3 ]",
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "x86_64",
+    "device": "CPU",
+    "batch": 16,
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "pandas": "2.2.3",
+      "torch": "2.8.0+cpu",
+      "scikit-learn": "1.7.2",
+      "matplotlib": "3.10.8",
+      "pytest": "9.2.0",
+      "nbclient": "0.11.0"
+    }
+  }
+}
